@@ -1,0 +1,28 @@
+@charset "utf-8";
+ 
+*
+{
+
+	margin: 0;
+	padding: 0;
+	/* user-select: none;
+	-ms-user-select: none;
+	-moz-user-select: none;
+	-webkit-user-select: none;
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box;
+	-webkit-appearance: none;
+	-webkit-backface-visibility: hidden; */
+	-webkit-tap-highlight-color: rgba(0,0,0,0);
+    font-family: '微软雅黑', sans-serif;
+
+}
+.el-button{
+	border-radius: 2px;
+
+	/* 阴影 */
+	box-shadow: 0 0 8px  rgba(0, 0, 0, 0.1);
+
+}
+
+
